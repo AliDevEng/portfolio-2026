@@ -52,8 +52,12 @@ export interface SkillCategory {
 export interface Project {
   title: string;
   description: string;
+  category?: string;
   tech: string[];
+  highlights?: string[];
   source: string;
+  demo?: string;
+  featured?: boolean;
   confidential?: boolean;
 }
 

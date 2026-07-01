@@ -143,7 +143,60 @@ export const skillCategories: SkillCategory[] = [
 /* ─── Projects ─── */
 export const projects: Project[] = [
   {
+    title: "TradeSignal AI – AI Trading Signal Platform",
+    category: "Full-Stack · AI",
+    description:
+      "Full-stack platform that analyses FX and precious-metals markets to generate structured trading signals — entry, stop-loss, and three take-profit targets — from AI-driven, multi-timeframe technical analysis. A provider pattern lets the AI engine switch between Groq and Anthropic Claude, while an async FastAPI backend ingests and schedules market data on a PostgreSQL store.",
+    tech: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Zustand",
+      "React Query",
+      "FastAPI",
+      "Python",
+      "SQLAlchemy 2.0",
+      "PostgreSQL 16",
+      "Anthropic Claude",
+    ],
+    highlights: [
+      "AI-driven, multi-timeframe analysis producing entry, stop-loss and TP1–TP3 targets per asset",
+      "Provider pattern for a switchable AI backend (Groq in dev, Anthropic Claude in production)",
+      "Async FastAPI + PostgreSQL with scheduled market-data ingestion via APScheduler and Twelve Data",
+    ],
+    source: "https://github.com/AliDevEng/TradeSignalApp",
+    featured: true,
+  },
+  {
+    title: "FareTracker – Flight Price Tracking App",
+    category: "Full-Stack",
+    description:
+      "End-to-end flight-price tracker that removes the tedium of watching airline fares: set a target price for a route, walk away, and get notified when fares drop below it. Users manage multiple watches across currencies through a polished React interface backed by a cleanly layered FastAPI service.",
+    tech: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS 4",
+      "shadcn/ui",
+      "TanStack Query",
+      "Zod",
+      "FastAPI",
+      "Python 3.11",
+      "Pydantic v2",
+      "PostgreSQL",
+    ],
+    highlights: [
+      "Full CRUD flight watches with target-price comparison and multi-currency support (SEK/EUR/GBP/USD)",
+      "Layered FastAPI backend (routes → services → database) with Pydantic v2 validation and dependency injection",
+      "Type-safe end to end, covered by a pytest service-layer test suite",
+    ],
+    source: "https://github.com/AliDevEng/FareTracker-FullStack",
+    featured: true,
+  },
+  {
     title: "Car Rental Management System – Backend API (.NET)",
+    category: "Backend API",
     description:
       "Scalable RESTful backend API built with .NET 10 and Clean Architecture principles, designed for managing car inventory, bookings, and administrative operations. Features a layered architecture with Entity Framework Core, code-first migrations, and a foundation for JWT-based authentication.",
     tech: [
@@ -159,6 +212,7 @@ export const projects: Project[] = [
   },
   {
     title: "Fullstack Car Rental System (Java)",
+    category: "Full-Stack",
     description:
       "End-to-end car rental platform with booking workflows, admin dashboards, and customer-facing views. Built with a structured domain model, RESTful API layer using Spring Boot, and SQL persistence via MySQL. Includes role-based access and data validation across the full stack.",
     tech: ["Java", "Spring Boot", "MySQL", "JavaScript", "REST API"],
@@ -167,6 +221,7 @@ export const projects: Project[] = [
   },
   {
     title: "Energy-Tech Internship – Production Contributions",
+    category: "Professional",
     description:
       "Delivered production-grade backend and frontend improvements during internship at an energy-tech company. Focused on building reliable REST APIs, React-based UI features, and SQL-backed data flows within Agile workflows, Docker containers, and CI/CD pipelines.",
     tech: ["Node.js", "TypeScript", "React", "SQL", "Docker", "CI/CD"],
